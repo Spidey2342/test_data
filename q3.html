@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us</title>
+</head>
+
+<body>
+    <nav>
+        <header>
+            Study-group
+        </header>
+
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+
+            <a href="q2.html">
+                <li>About</li>
+            </a>
+            <a href="q3.html">
+                <li>Join us</li>
+            </a>
+        </ul>
+    </nav>
+    <main>
+        <form action="/register">
+            <label for="fullname">
+                <p>Full Name: </p>
+                <input type="text" id="fullname" required>
+            </label>
+            <label for="email">
+                <p>Email: </p>
+                <input type="email" id="email" required>
+            </label>
+            <label for="password">
+                <p>Password: </p>
+                <input type="password" id="password" max="8" required>
+            </label>
+            <label for="phonenumber">
+                <p>Phone Number: </p>
+                <input type="tel" id="phonenumber">
+            </label>
+            <label for="age">
+                <p>Age: </p>
+                <input type="number" id="age" min="16" max="99" required>
+            </label>
+            <label for="country">
+                <p>Country: </p>
+                <select name="country" id="country">
+                    <option value="country">Choose your Country</option>
+                    <option value="ghana">Ghana</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="togo">Togo</option>
+
+                </select>
+            </label>
+            <label for="contact">
+                <p>What is your contact preference:</p>
+                <label for="contact"><input type="radio" value="email" name="contact">Email</label>
+                <label for="contact"><input type="radio" value="number" name="contact">Phone Number</label>
+            </label>
+            <label for="interest">
+                <p>What is your interest:</p>
+                <label for="interest"><input type="checkbox" value="email" name="interest">Web development</label>
+                <label for="interest"><input type="checkbox" value="number" name="interest">C++</label>
+                <label for="interest"><input type="checkbox" value="number" name="interest">Games</label>
+            </label>
+            <label for="reason">
+                <p>Why do you want to join?</p>
+                <textarea name="reason" id="reason"></textarea>
+            </label>
+            <label for="">I agree to the club rules <input type="checkbox" required></label>
+            <button type="submit">Submit Your Form.</button>
+        </form>
+    </main>
+</body>
+
+</html>

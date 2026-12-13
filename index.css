@@ -1,0 +1,39 @@
+/* body{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.79),rgba(225, 13, 13, 0.935),rgba(0, 0, 0, 0.272)), url(Modern\ Fintech\ Lifestyle\ Branding\ Campaign\ _\ Future-Ready\ Technology\ Visual\ Identity.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+section{
+  
+  
+    padding: 30px;
+}
+/* p{
+    display: inline;
+}
+a{
+    display: block;
+} */
+#Home{
+    margin: 10px;
+    border: 2px solid black;
+    font-size: 1.6em;
+}
+#Home p{
+    /* font-size: 3.3em; */
+}
+.one{
+    width: 150px;
+    height: 190px;
+    border: 2px solid black;
+    background: yellow;
+}
+.two{
+     width: 50px;
+    height: 100px;
+    border: 2px solid black;
+    background: blue;
+}
